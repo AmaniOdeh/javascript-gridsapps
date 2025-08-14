@@ -1,0 +1,1 @@
+export function formatItems(items) { return items.join(', '); }
